@@ -1,1 +1,6 @@
 # Parametric-Voronoi-Mapper
+Overview: This project generates 2D Voronoi diagrams from a set of seed points using OpenSCAD. 
+Computational method: For each pair of points, the code computes midpoints and perpendicular bisectors, then uses geometric clipping with boolean subtraction to approximate the Voronoi edges. The underlying principle is that each region contains all points closer to its seed than to any other seed. 
+Computational skills demonstrated: algorithmic thinking, coordinate geometry, and programmatic model construction rather than static drawing. Reproducibility: Open the .scad file in OpenSCAD. Modify the my_points list to generate new diagrams. 
+Limitations: This is a 2D implementation with finite clipping regions, not infinite geometry.
+Next Steps: I eventually plan for my program to be able to intake points on a 3D plane to render a 3D voronoi diagram, as this connects closer to my goal of mathematically defining the geometry of non-uniform polycatenated architected materials.  These PAMs are similar to chainmail, and consist of hard (often printed) geometric shapes that interlink to form a soft material. With a voronoi generator such as this, creating or mapping non-uniform PAMs would be much easier to visualize and model, but cannot be structurally simulated for experimentation.
